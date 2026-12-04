@@ -49,4 +49,12 @@ LeetCode Question Answer
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/lokeshkshaw2006-bot/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
+## Two Pointers
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/lokeshkshaw2006-bot/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
+## String
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/lokeshkshaw2006-bot/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
